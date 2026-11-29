@@ -3,7 +3,7 @@ name: auditoria-practicas-agente
 description: Detecta incumplimientos de AGENTS.md y de las reglas y skills activas del repositorio. Debe ejecutarse siempre antes de crear un commit, incluso si el desarrollador no la solicita.
 ---
 
-# Auditoria de practicas del agente
+# Auditoria de practicas del agente.
 
 ## Activacion
 
