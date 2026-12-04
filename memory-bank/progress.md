@@ -23,3 +23,10 @@
 - **Fecha:** 2026-12-04
 - **Agente de IA:** GitHub Copilot
 - **Proceso:** se convirtieron las tablas y los párrafos del [contexto tecnológico](./techContext.md) en listas, conservando las secciones y los enlaces.
+
+## 4. Regla sobre el formato de los documentos Markdown
+
+- **Usuario:** solicitante de la sesión (nombre no indicado).
+- **Fecha:** 2026-12-04
+- **Agente de IA:** GitHub Copilot
+- **Proceso:** se consultó el formato preferido y se redactó la [regla de formato Markdown](../.agents/rules/Rule2-FormatoDeDocumentosMarkdown.md) con un párrafo y una lista de opciones.
