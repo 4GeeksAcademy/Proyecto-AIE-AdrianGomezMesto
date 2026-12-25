@@ -5,80 +5,99 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Descubre Brasaland: cocina a la brasa, sabor consistente y atención cálida en Colombia y Florida desde 2008.">
     <title>Brasaland | Cocina a la brasa desde 2008</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <header>
-        <a href="#inicio" aria-label="Brasaland, ir al inicio">
-            <img src="images/logo-brasaland.png" alt="Logotipo de Brasaland" width="180" height="60">
+<body class="bg-[#faf7f0] text-[#34291f] antialiased">
+    <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:text-[#244c37] focus:shadow-lg">Saltar al contenido</a>
+    <header class="sticky top-0 z-40 border-b border-[#e8dfd1] bg-[#faf7f0]/95 shadow-sm backdrop-blur">
+        <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
+        <a href="#inicio" aria-label="Brasaland, ir al inicio" class="font-serif text-2xl font-bold tracking-wide text-[#31583e] sm:text-3xl">
+            Brasaland<span class="text-[#b36b38]">.</span>
         </a>
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#nosotros">Nuestra historia</a></li>
-                <li><a href="#experiencia">Nuestra experiencia</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-                <li>Formulario de contacto</li>
+        <nav aria-label="Navegación principal" class="w-full sm:w-auto">
+            <ul class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-[#514638] sm:gap-x-7">
+                <li><a class="rounded-sm transition-colors hover:text-[#a85e2d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a85e2d]" href="#inicio">Inicio</a></li>
+                <li><a class="rounded-sm transition-colors hover:text-[#a85e2d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a85e2d]" href="#nosotros">Nuestra historia</a></li>
+                <li><a class="rounded-sm transition-colors hover:text-[#a85e2d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a85e2d]" href="#experiencia">Nuestra experiencia</a></li>
+                <li><a class="rounded-sm transition-colors hover:text-[#a85e2d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a85e2d]" href="#contacto">Contacto</a></li>
             </ul>
         </nav>
+        </div>
     </header>
 
-    <main>
-        <section id="inicio" aria-labelledby="titulo-principal">
-            <p>Desde Medellín hasta Florida, desde 2008</p>
-            <h1 id="titulo-principal">El sabor de la brasa que reúne a todos</h1>
-            <p>Somos Brasaland, una cadena de restaurantes nacida en Medellín que lleva la cocina a la brasa a Colombia y Florida. Preparamos cada visita con sabor, calidez y un servicio ágil.</p>
-            <p>Elígenos para disfrutar de una experiencia consistente y cercana, estés donde estés.</p>
-            <a href="#contacto">Conoce Brasaland</a>
+    <main id="contenido">
+        <section id="inicio" aria-labelledby="titulo-principal" class="relative isolate flex min-h-[78vh] items-center overflow-hidden bg-[#26392c]">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcwkGuCUcLICPKgGDRtu5CiXwj-4Hz27Zde64bHWld2w&s=10" alt="parrilla con carne al fuego" class="absolute inset-0 -z-20 h-full w-full object-cover">
+            <div aria-hidden="true" class="absolute inset-0 -z-10 bg-gradient-to-r from-[#1c2c22]/95 via-[#26392c]/80 to-[#26392c]/30"></div>
+            <div class="mx-auto w-full max-w-7xl px-5 py-24 sm:px-8 sm:py-32">
+                <div class="max-w-3xl text-white">
+                    <p class="mb-5 inline-flex rounded-full border border-[#e8c894]/60 bg-black/20 px-4 py-2 text-sm font-semibold tracking-wide text-[#f5d9a9]">Desde Medellín hasta Florida, desde 2008</p>
+                    <h1 id="titulo-principal" class="font-serif text-4xl font-bold leading-tight sm:text-5xl lg:text-7xl">El sabor de la brasa que reúne a todos</h1>
+                    <p class="mt-6 max-w-2xl text-lg leading-8 text-white/90 sm:text-xl">Somos Brasaland, una cadena de restaurantes nacida en Medellín que lleva la cocina a la brasa a Colombia y Florida. Preparamos cada visita con sabor, calidez y un servicio ágil.</p>
+                    <p class="mt-3 max-w-2xl leading-7 text-white/85">Elígenos para disfrutar de una experiencia consistente y cercana, estés donde estés.</p>
+                    <a href="#contacto" class="mt-8 inline-flex min-h-12 items-center justify-center rounded-md bg-[#c27a42] px-6 py-3 font-bold text-white shadow-lg transition-colors hover:bg-[#a85e2d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Conoce Brasaland <span aria-hidden="true" class="ml-2">→</span></a>
+                </div>
+            </div>
         </section>
 
-        <section id="nosotros" aria-labelledby="titulo-nosotros">
-            <h2 id="titulo-nosotros">Una historia hecha a la brasa</h2>
-            <p>Desde nuestro primer restaurante familiar en Medellín en 2008, hemos crecido hasta contar con 14 locales en Colombia y Estados Unidos. Crecemos sin perder lo que nos define: buena comida, atención cálida y una cocina que se mueve rápido.</p>
+        <section id="nosotros" aria-labelledby="titulo-nosotros" class="mx-auto grid max-w-7xl gap-8 px-5 py-20 sm:px-8 lg:grid-cols-[0.7fr_1.3fr] lg:items-center lg:gap-16 lg:py-28">
+            <p class="font-serif text-sm font-bold uppercase tracking-[0.2em] text-[#a85e2d]">Nuestra historia</p>
+            <div>
+                <h2 id="titulo-nosotros" class="font-serif text-3xl font-bold leading-tight text-[#31583e] sm:text-4xl">Una historia hecha a la brasa</h2>
+                <p class="mt-6 max-w-3xl text-lg leading-8 text-[#5b5145]">Desde nuestro primer restaurante familiar en Medellín en 2008, hemos crecido hasta contar con 14 locales en Colombia y Estados Unidos. Crecemos sin perder lo que nos define: buena comida, atención cálida y una cocina que se mueve rápido.</p>
+            </div>
         </section>
 
-        <section id="experiencia" aria-labelledby="titulo-experiencia">
-            <h2 id="titulo-experiencia">Lo que hace especial cada visita</h2>
-            <article>
-                <h3>Un sabor consistente</h3>
-                <p>Trabajamos para ofrecer la misma experiencia Brasaland en todos nuestros restaurantes, de Medellín a Florida.</p>
+        <section id="experiencia" aria-labelledby="titulo-experiencia" class="bg-[#eee8dc] px-5 py-20 sm:px-8 lg:py-24">
+            <div class="mx-auto max-w-7xl">
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-[#a85e2d]">La experiencia Brasaland</p>
+            <h2 id="titulo-experiencia" class="mt-3 max-w-2xl font-serif text-3xl font-bold leading-tight text-[#31583e] sm:text-4xl">Lo que hace especial cada visita</h2>
+            <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="rounded-xl border border-[#e1d7c8] bg-[#faf7f0] p-6 shadow-sm transition-transform hover:-translate-y-1">
+                <span aria-hidden="true" class="text-2xl text-[#b36b38]">✦</span>
+                <h3 class="mt-4 font-serif text-xl font-bold text-[#31583e]">Un sabor consistente</h3>
+                <p class="mt-3 leading-7 text-[#5b5145]">Trabajamos para ofrecer la misma experiencia Brasaland en todos nuestros restaurantes, de Medellín a Florida.</p>
             </article>
-            <article>
-                <h3>Calidez en cada mesa</h3>
-                <p>Creemos que disfrutar de una buena comida también significa sentirse bienvenido y atendido.</p>
+            <article class="rounded-xl border border-[#e1d7c8] bg-[#faf7f0] p-6 shadow-sm transition-transform hover:-translate-y-1">
+                <span aria-hidden="true" class="text-2xl text-[#b36b38]">✦</span>
+                <h3 class="mt-4 font-serif text-xl font-bold text-[#31583e]">Calidez en cada mesa</h3>
+                <p class="mt-3 leading-7 text-[#5b5145]">Creemos que disfrutar de una buena comida también significa sentirse bienvenido y atendido.</p>
             </article>
-            <article>
-                <h3>La brasa, con ritmo</h3>
-                <p>Combinamos el carácter de la cocina a la brasa con un servicio ágil, para que disfrutes cada momento.</p>
+            <article class="rounded-xl border border-[#e1d7c8] bg-[#faf7f0] p-6 shadow-sm transition-transform hover:-translate-y-1">
+                <span aria-hidden="true" class="text-2xl text-[#b36b38]">✦</span>
+                <h3 class="mt-4 font-serif text-xl font-bold text-[#31583e]">La brasa, con ritmo</h3>
+                <p class="mt-3 leading-7 text-[#5b5145]">Combinamos el carácter de la cocina a la brasa con un servicio ágil, para que disfrutes cada momento.</p>
             </article>
-            <article>
-                <h3>Una marca, dos países</h3>
-                <p>Estamos presentes en Colombia y Florida, acercando nuestra propuesta a comunidades y culturas distintas.</p>
+            <article class="rounded-xl border border-[#e1d7c8] bg-[#faf7f0] p-6 shadow-sm transition-transform hover:-translate-y-1">
+                <span aria-hidden="true" class="text-2xl text-[#b36b38]">✦</span>
+                <h3 class="mt-4 font-serif text-xl font-bold text-[#31583e]">Una marca, dos países</h3>
+                <p class="mt-3 leading-7 text-[#5b5145]">Estamos presentes en Colombia y Florida, acercando nuestra propuesta a comunidades y culturas distintas.</p>
             </article>
+            </div>
+            </div>
         </section>
 
-        <section id="contacto" aria-labelledby="titulo-contacto">
-            <h2 id="titulo-contacto">Ven a compartir con nosotros</h2>
-            <p>¿Tienes una consulta o quieres saber más sobre Brasaland? Ponte en contacto con nuestro equipo.</p>
-            <address>
-                <p>Correo electrónico: <a href="mailto:info@brasaland.com">info@brasaland.com</a></p>
-                <p>Colombia: <a href="tel:+570000000000">Teléfono pendiente de confirmar</a></p>
-                <p>Estados Unidos (Florida): <a href="tel:+10000000000">Teléfono pendiente de confirmar</a></p>
+        <section id="contacto" aria-labelledby="titulo-contacto" class="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:py-24">
+            <div class="grid gap-10 rounded-2xl bg-[#31583e] p-7 text-white shadow-xl sm:p-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center lg:p-14">
+            <div>
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-[#f2c48c]">Contacto</p>
+            <h2 id="titulo-contacto" class="mt-3 font-serif text-3xl font-bold leading-tight sm:text-4xl">Ven a compartir con nosotros</h2>
+            <p class="mt-5 max-w-xl leading-7 text-white/85">¿Tienes una consulta o quieres saber más sobre Brasaland? Ponte en contacto con nuestro equipo.</p>
+            </div>
+            <address class="not-italic">
+                <p class="border-b border-white/20 py-3 text-white/80">Correo electrónico: <a class="font-semibold text-white underline decoration-[#f2c48c] underline-offset-4 hover:text-[#f2c48c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white" href="mailto:info@brasaland.com">info@brasaland.com</a></p>
+                <p class="border-b border-white/20 py-3 text-white/80">Colombia: Teléfono pendiente de confirmar</p>
+                <p class="py-3 text-white/80">Estados Unidos (Florida): Teléfono pendiente de confirmar</p>
             </address>
-            <nav aria-label="Redes sociales">
-                <h3>Síguenos</h3>
-                <ul>
-                    <li><a href="#" aria-label="Instagram de Brasaland">Instagram</a></li>
-                    <li><a href="#" aria-label="Twitter de Brasaland">Twitter</a></li>
-                    <li><a href="#" aria-label="Facebook de Brasaland">Facebook</a></li>
-                    <li><a href="#" aria-label="TikTok de Brasaland">TikTok</a></li>
-                </ul>
-            </nav>
+            </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="border-t border-[#e8dfd1] bg-[#f1ece2] px-5 py-7 text-sm text-[#625849] sm:px-8">
+        <div class="mx-auto flex max-w-7xl flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
         <p>&copy; 2026 Brasaland. Todos los derechos reservados.</p>
         <p>Cocina a la brasa desde Medellín, para Colombia y Florida.</p>
+        </div>
     </footer>
 </body>
 </html>
