@@ -82,3 +82,32 @@
   1. Se añadió al extremo derecho de la navegación principal de [index.html](../uis/web/index.html) un enlace «Registrarse» con apariencia de botón y foco visible.
   2. El enlace apunta a [aplication.html](../uis/web/aplication.html), la página del formulario de registro.
   3. Se comprobó que el archivo de destino existe y que los diagnósticos disponibles de `index.html` no reportan errores.
+
+## 10. Botón para restablecer el formulario de registro
+
+- **Usuario:** solicitante de la sesión (nombre no indicado).
+- **Fecha:** 2026-12-26
+- **Agente de IA:** GitHub Copilot
+- **Proceso:**
+  1. Se añadió a [aplication.html](../uis/web/aplication.html) un botón secundario «Limpiar formulario» con `type="reset"`, que restaura los controles a sus valores iniciales.
+  2. Se restablecen también los mensajes y estados de validación, la confirmación de envío y los controles de visibilidad de contraseña.
+  3. Se revisaron los diagnósticos disponibles del archivo y no se encontraron errores.
+
+## 11. Validación externa y confirmación del registro
+
+- **Usuario:** solicitante de la sesión (nombre no indicado).
+- **Fecha:** 2026-12-26
+- **Agente de IA:** GitHub Copilot
+- **Proceso:**
+  1. Se trasladó el JavaScript del formulario de [aplication.html](../uis/web/aplication.html) a [validation.js](../uis/web/validation.js) y se vinculó con carga diferida.
+  2. Se implementaron validaciones de campos obligatorios, formato y coincidencia de correo, longitud y coincidencia de contraseñas, y consentimiento; los errores aparecen junto al campo y se limpian al corregirlo.
+  3. Se añadió un diálogo accesible de confirmación al simular el envío; el formulario continúa sin enviar ni almacenar datos.
+
+## 12. Restablecimiento de campos tras el envío simulado
+
+- **Usuario:** solicitante de la sesión (nombre no indicado).
+- **Fecha:** 2026-12-26
+- **Agente de IA:** GitHub Copilot
+- **Proceso:**
+  1. Se actualizó el manejador de envío de [validation.js](../uis/web/validation.js) para restablecer el formulario cuando todas las validaciones pasan.
+  2. Se conserva abierto el diálogo de éxito y se limpian los errores y los valores introducidos tras el envío simulado.
