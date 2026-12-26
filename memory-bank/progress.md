@@ -50,3 +50,35 @@
   1. Se consultaron las instrucciones del repositorio, el briefing y las reglas aplicables.
   2. Se creó la guía de buenas prácticas de accesibilidad en [RevisiónAplicación-Accesibilidad/SKILL.md](../.agents/skills/RevisiónAplicación-Accesibilidad/SKILL.md), con criterios semánticos, teclado, lectores de pantalla y verificación.
   3. Se creó la guía de SEO y GEO en [RevisiónAplicación-SEO-GEO/SKILL.md](../.agents/skills/RevisiónAplicación-SEO-GEO/SKILL.md), con recomendaciones técnicas, de contenido, datos estructurados, presencia local y evaluación.
+
+## 7. Estilizado de la landing page de Brasaland
+
+- **Usuario:** solicitante de la sesión (nombre no indicado).
+- **Fecha:** 2026-12-25
+- **Agente de IA:** GitHub Copilot
+- **Proceso:**
+  1. Se integró en [index.html](../uis/web/index.html) Tailwind CSS mediante CDN y se aplicó una presentación adaptable con una paleta cálida de verdes y marrones.
+  2. Se utilizó en el hero la imagen local añadida por el usuario, ubicada en [uis/resources](../uis/resources/).
+  3. Se conservaron las secciones semánticas, se añadió un enlace para saltar al contenido y foco visible; se retiraron los enlaces de redes sociales cuyo destino era `#`.
+  4. Se comprobó que el HTML no presentara errores y que la imagen referenciada existiera.
+
+## 8. Formulario de registro independiente para clientes
+
+- **Usuario:** solicitante de la sesión (nombre no indicado).
+- **Fecha:** 2026-12-25
+- **Agente de IA:** GitHub Copilot
+- **Proceso:**
+  1. Se revisaron el [briefing de Brasaland](../BRIEFING.md), las instrucciones del repositorio y las guías de accesibilidad y SEO/GEO.
+  2. Se creó en [aplication.html](../uis/web/aplication.html) un formulario de registro independiente con etiquetas asociadas, los campos solicitados y los adicionales confirmados: dirección, país, ciudad y consentimientos.
+  3. Se añadieron controles para mostrar u ocultar contraseñas, comprobación local de coincidencia de correo y contraseña, y validación sin envío ni almacenamiento de los datos.
+  4. Se revisaron los diagnósticos del archivo sin encontrar errores; el formulario no se conectó a la landing page.
+
+## 9. Enlace de registro desde la landing page
+
+- **Usuario:** solicitante de la sesión (nombre no indicado).
+- **Fecha:** 2026-12-26
+- **Agente de IA:** GitHub Copilot
+- **Proceso:**
+  1. Se añadió al extremo derecho de la navegación principal de [index.html](../uis/web/index.html) un enlace «Registrarse» con apariencia de botón y foco visible.
+  2. El enlace apunta a [aplication.html](../uis/web/aplication.html), la página del formulario de registro.
+  3. Se comprobó que el archivo de destino existe y que los diagnósticos disponibles de `index.html` no reportan errores.
